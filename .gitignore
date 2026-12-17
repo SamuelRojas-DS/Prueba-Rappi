@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+# Datos crudos (201 CSV): no se suben. Sí se suben data/clean.parquet y data/gaps.csv
+data/raw/
+__MACOSX/
+# Configuración local de Claude Code y scripts de instalación de la plantilla
+.claude/
+INSTALAR.bat
+instalar.ps1
